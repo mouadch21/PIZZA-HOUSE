@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="520.0" style="-fx-background-color: #ECECE7;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.SignupController">
+    <left>
+        <AnchorPane prefHeight="407.0" prefWidth="228.0" style="-fx-background-color: #E41E2B;" BorderPane.alignment="CENTER">
+            <children>
+                <ImageView fx:id="pizzaImageView" fitHeight="200.0" fitWidth="200.0" layoutX="42.0" layoutY="85.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@IMAGE/pizza.jpg" />
+                    </image>
+                </ImageView>
+                <Label layoutX="42.0" layoutY="320.0" prefHeight="30.0" prefWidth="145.0" text="Create Account" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Button fx:id="alreadyHaveAccountButton" layoutX="30.0" layoutY="350.0" mnemonicParsing="false" onAction="#alreadyHaveAccountButtonOnAction" prefHeight="30.0" prefWidth="170.0" style="-fx-background-color: transparent; -fx-border-color: white; -fx-border-radius: 3;" text="Already have an Account" textFill="WHITE">
+                    <font>
+                        <Font size="12.0" />
+                    </font>
+                </Button>
+            </children>
+        </AnchorPane>
+    </left>
+    <right>
+        <AnchorPane prefHeight="400.0" prefWidth="332.0" style="-fx-background-color: white;" BorderPane.alignment="CENTER">
+            <children>
+                <ImageView fx:id="logoImageView" fitHeight="60.0" fitWidth="120.0" layoutX="115.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@IMAGE/logo.jpg" />
+                    </image>
+                </ImageView>
+
+                <Label layoutX="20.0" layoutY="100.0" prefHeight="30.0" prefWidth="200.0" text="Register Account" textFill="#e41e2b">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+
+                <TextField fx:id="usernameTextField" layoutX="20.0" layoutY="140.0" prefHeight="30.0" prefWidth="250.0" promptText="Username" style="-fx-border-color: #ccc; -fx-border-radius: 3;" />
+
+                <PasswordField fx:id="passwordField" layoutX="20.0" layoutY="180.0" prefHeight="30.0" prefWidth="250.0" promptText="Password" style="-fx-border-color: #ccc; -fx-border-radius: 3;" />
+
+                <TextField fx:id="phoneTextField" layoutX="20.0" layoutY="220.0" prefHeight="30.0" prefWidth="250.0" promptText="Number Phone" style="-fx-border-color: #ccc; -fx-border-radius: 3;" />
+
+                <TextField fx:id="addressTextField" layoutX="20.0" layoutY="260.0" prefHeight="30.0" prefWidth="250.0" promptText="Address" style="-fx-border-color: #ccc; -fx-border-radius: 3;" />
+
+                <TextField fx:id="emailTextField" layoutX="20.0" layoutY="300.0" prefHeight="30.0" prefWidth="250.0" promptText="Email" style="-fx-border-color: #ccc; -fx-border-radius: 3;" />
+
+                <Button fx:id="signUpButton" layoutX="20.0" layoutY="350.0" mnemonicParsing="false" onAction="#signUpButtonOnAction" prefHeight="30.0" prefWidth="250.0" style="-fx-background-color: #E41E2B;" text="Sign Up" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+
+                <Label fx:id="signupMessageLabel" alignment="CENTER" layoutX="20.0" layoutY="330.0" prefHeight="19.0" prefWidth="250.0" text="" textFill="#f40c0c">
+                    <font>
+                        <Font size="13.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+    </right>
+</BorderPane>

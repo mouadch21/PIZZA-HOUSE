@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.client.ClientDashboardController">
+    <left>
+        <VBox prefHeight="600.0" prefWidth="200.0" style="-fx-background-color: #E41E2B;" BorderPane.alignment="CENTER">
+            <children>
+                <ImageView fx:id="logoImageView" fitHeight="100.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../IMAGE/logo.png" />
+                    </image>
+                </ImageView>
+                <Label alignment="CENTER" prefHeight="50.0" prefWidth="200.0" text="Pizza House" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+                <Button fx:id="menuButton" mnemonicParsing="false" onAction="#menuButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #E41E2B; -fx-border-color: white; -fx-border-width: 0 0 1 0;" text="Menu" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="ordersButton" mnemonicParsing="false" onAction="#ordersButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #E41E2B; -fx-border-color: white; -fx-border-width: 0 0 1 0;" text="Mes Commandes" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="cartButton" mnemonicParsing="false" onAction="#cartButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #E41E2B; -fx-border-color: white; -fx-border-width: 0 0 1 0;" text="Panier" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Pane prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS" />
+                <Button fx:id="logoutButton" mnemonicParsing="false" onAction="#logoutButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #E41E2B; -fx-border-color: white; -fx-border-width: 1 0 0 0;" text="Déconnexion" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="contentArea" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+    </center>
+</BorderPane>

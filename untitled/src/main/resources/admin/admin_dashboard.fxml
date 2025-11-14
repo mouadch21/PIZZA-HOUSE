@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.admin.AdminDashboardController">
+    <left>
+        <VBox prefHeight="600.0" prefWidth="200.0" style="-fx-background-color: #333333;" BorderPane.alignment="CENTER">
+            <children>
+                <ImageView fx:id="logoImageView" fitHeight="100.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@../IMAGE/logo.png" />
+                    </image>
+                </ImageView>
+                <Label alignment="CENTER" prefHeight="50.0" prefWidth="200.0" text="Admin Dashboard" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="18.0" />
+                    </font>
+                </Label>
+                <Button fx:id="manageProductsButton" mnemonicParsing="false" onAction="#manageProductsButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #333333; -fx-border-color: #444444; -fx-border-width: 0 0 1 0;" text="Gérer les Produits" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="manageUsersButton" mnemonicParsing="false" onAction="#manageUsersButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #333333; -fx-border-color: #444444; -fx-border-width: 0 0 1 0;" text="Gérer les Utilisateurs" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="viewOrdersButton" mnemonicParsing="false" onAction="#viewOrdersButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #333333; -fx-border-color: #444444; -fx-border-width: 0 0 1 0;" text="Voir les Commandes" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+                <Pane prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS" />
+                <Button fx:id="logoutButton" mnemonicParsing="false" onAction="#logoutButtonOnAction" prefHeight="50.0" prefWidth="200.0" style="-fx-background-color: #E41E2B;" text="Déconnexion" textFill="WHITE">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Button>
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <StackPane fx:id="contentArea" prefHeight="150.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+    </center>
+</BorderPane>
